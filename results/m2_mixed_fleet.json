@@ -1,0 +1,669 @@
+{
+  "table": [
+    {
+      "method": "M1: CW + Local Search (vans only)",
+      "miles": 6835,
+      "feasible": true,
+      "runtime_s": 0.19,
+      "van_routes": 29,
+      "st_routes": 0,
+      "vans_needed": 7,
+      "st_needed": 0,
+      "overnight": 10
+    },
+    {
+      "method": "M1: Simulated Annealing (vans only)",
+      "miles": 6748,
+      "feasible": true,
+      "runtime_s": 0,
+      "van_routes": 28,
+      "st_routes": 0,
+      "vans_needed": 7,
+      "st_needed": 0,
+      "overnight": 9
+    },
+    {
+      "method": "M2: Clarke-Wright",
+      "miles": 7742,
+      "feasible": true,
+      "runtime_s": 0.01,
+      "van_routes": 20,
+      "st_routes": 17,
+      "vans_needed": 5,
+      "st_needed": 6,
+      "overnight": 8
+    },
+    {
+      "method": "M2: Separate fleets (no shared routes) + LS",
+      "miles": 7814,
+      "feasible": true,
+      "runtime_s": 0.12,
+      "van_routes": 26,
+      "st_routes": 10,
+      "vans_needed": 6,
+      "st_needed": 3,
+      "overnight": 8
+    },
+    {
+      "method": "M2: CW + Local Search",
+      "miles": 7525,
+      "feasible": true,
+      "runtime_s": 0.17,
+      "van_routes": 21,
+      "st_routes": 16,
+      "vans_needed": 5,
+      "st_needed": 5,
+      "overnight": 8
+    },
+    {
+      "method": "M2: Simulated Annealing (best of 10, seed 9)",
+      "miles": 7396,
+      "feasible": true,
+      "runtime_s": 1.14,
+      "van_routes": 21,
+      "st_routes": 15,
+      "vans_needed": 5,
+      "st_needed": 5,
+      "overnight": 9
+    }
+  ],
+  "sa_mixed_runs": [
+    7449,
+    7448,
+    7500,
+    7468,
+    7422,
+    7505,
+    7467,
+    7478,
+    7463,
+    7396
+  ],
+  "best_routes": [
+    {
+      "vehicle": "van",
+      "day": "Mon",
+      "orders": [
+        132,
+        175,
+        258
+      ],
+      "miles": 483.0,
+      "cube": 569,
+      "overnight": true
+    },
+    {
+      "vehicle": "st",
+      "day": "Mon",
+      "orders": [
+        255,
+        162,
+        244,
+        209,
+        28,
+        70
+      ],
+      "miles": 40.0,
+      "cube": 920,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Mon",
+      "orders": [
+        168,
+        15,
+        14,
+        241,
+        87,
+        85,
+        250,
+        109,
+        128,
+        45
+      ],
+      "miles": 401.0,
+      "cube": 3060,
+      "overnight": true
+    },
+    {
+      "vehicle": "st",
+      "day": "Mon",
+      "orders": [
+        180,
+        155,
+        223,
+        104,
+        152,
+        58,
+        80,
+        192,
+        32
+      ],
+      "miles": 237.0,
+      "cube": 1394,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Mon",
+      "orders": [
+        251,
+        117,
+        90,
+        178,
+        23
+      ],
+      "miles": 65.0,
+      "cube": 2335,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Mon",
+      "orders": [
+        188,
+        201,
+        20,
+        217,
+        40,
+        76,
+        120,
+        237,
+        207,
+        67
+      ],
+      "miles": 286.0,
+      "cube": 1945,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Tue",
+      "orders": [
+        140,
+        72,
+        186,
+        42,
+        221,
+        26,
+        212
+      ],
+      "miles": 61.0,
+      "cube": 1267,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Tue",
+      "orders": [
+        92,
+        51,
+        122,
+        33,
+        8,
+        66
+      ],
+      "miles": 73.0,
+      "cube": 1188,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Tue",
+      "orders": [
+        22,
+        4,
+        7
+      ],
+      "miles": 22.0,
+      "cube": 888,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Tue",
+      "orders": [
+        108,
+        78,
+        176,
+        235,
+        177,
+        148
+      ],
+      "miles": 234.0,
+      "cube": 1398,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Tue",
+      "orders": [
+        107,
+        125,
+        18,
+        153,
+        224,
+        60,
+        105,
+        74,
+        39,
+        133,
+        179
+      ],
+      "miles": 450.0,
+      "cube": 2512,
+      "overnight": true
+    },
+    {
+      "vehicle": "van",
+      "day": "Tue",
+      "orders": [
+        29,
+        68,
+        101,
+        243,
+        49,
+        57,
+        150,
+        52,
+        216,
+        254,
+        121,
+        50,
+        88
+      ],
+      "miles": 329.0,
+      "cube": 2100,
+      "overnight": true
+    },
+    {
+      "vehicle": "van",
+      "day": "Tue",
+      "orders": [
+        234,
+        181,
+        182,
+        146
+      ],
+      "miles": 447.0,
+      "cube": 809,
+      "overnight": true
+    },
+    {
+      "vehicle": "st",
+      "day": "Tue",
+      "orders": [
+        187,
+        211,
+        34,
+        10,
+        9,
+        163,
+        239,
+        71
+      ],
+      "miles": 43.0,
+      "cube": 1375,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Wed",
+      "orders": [
+        206,
+        43,
+        77,
+        38,
+        173
+      ],
+      "miles": 39.0,
+      "cube": 724,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Wed",
+      "orders": [
+        6
+      ],
+      "miles": 12.0,
+      "cube": 2699,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Wed",
+      "orders": [
+        135,
+        138,
+        225,
+        13,
+        65,
+        62,
+        12,
+        27
+      ],
+      "miles": 267.0,
+      "cube": 3161,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Wed",
+      "orders": [
+        238,
+        35,
+        246,
+        123,
+        115,
+        48,
+        156,
+        53,
+        257,
+        171,
+        261,
+        54
+      ],
+      "miles": 402.0,
+      "cube": 2777,
+      "overnight": true
+    },
+    {
+      "vehicle": "st",
+      "day": "Wed",
+      "orders": [
+        1,
+        37,
+        240,
+        96,
+        260,
+        158,
+        91
+      ],
+      "miles": 52.0,
+      "cube": 1293,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Wed",
+      "orders": [
+        73,
+        24,
+        139,
+        205,
+        233,
+        106,
+        193
+      ],
+      "miles": 281.0,
+      "cube": 3194,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Wed",
+      "orders": [
+        231,
+        81,
+        220,
+        55,
+        253,
+        248,
+        167,
+        200,
+        116,
+        149
+      ],
+      "miles": 302.0,
+      "cube": 1344,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Thu",
+      "orders": [
+        25,
+        5
+      ],
+      "miles": 42.0,
+      "cube": 2820,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Thu",
+      "orders": [
+        218,
+        194,
+        86,
+        136,
+        56,
+        199,
+        195,
+        113,
+        21
+      ],
+      "miles": 269.0,
+      "cube": 2924,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Thu",
+      "orders": [
+        100,
+        142,
+        229,
+        219,
+        215,
+        124,
+        190,
+        189
+      ],
+      "miles": 84.0,
+      "cube": 1378,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Thu",
+      "orders": [
+        93,
+        160,
+        166,
+        63,
+        61,
+        127,
+        36
+      ],
+      "miles": 327.0,
+      "cube": 1397,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Thu",
+      "orders": [
+        84,
+        170,
+        222,
+        151
+      ],
+      "miles": 206.0,
+      "cube": 573,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Thu",
+      "orders": [
+        159,
+        184,
+        185,
+        141,
+        232,
+        259,
+        154,
+        75
+      ],
+      "miles": 188.0,
+      "cube": 1297,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Thu",
+      "orders": [
+        245,
+        103,
+        79,
+        183,
+        69,
+        118,
+        97,
+        99
+      ],
+      "miles": 42.0,
+      "cube": 1341,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Thu",
+      "orders": [
+        102,
+        134,
+        119,
+        256,
+        197,
+        137,
+        147,
+        227,
+        247,
+        214
+      ],
+      "miles": 410.0,
+      "cube": 1941,
+      "overnight": true
+    },
+    {
+      "vehicle": "st",
+      "day": "Thu",
+      "orders": [
+        202,
+        31,
+        46,
+        95,
+        210,
+        131,
+        196
+      ],
+      "miles": 41.0,
+      "cube": 1338,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Fri",
+      "orders": [
+        3,
+        110,
+        252,
+        230
+      ],
+      "miles": 215.0,
+      "cube": 1393,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Fri",
+      "orders": [
+        11
+      ],
+      "miles": 44.0,
+      "cube": 3153,
+      "overnight": false
+    },
+    {
+      "vehicle": "st",
+      "day": "Fri",
+      "orders": [
+        191,
+        165,
+        174,
+        242,
+        169,
+        236,
+        82,
+        47,
+        208
+      ],
+      "miles": 64.0,
+      "cube": 1395,
+      "overnight": false
+    },
+    {
+      "vehicle": "van",
+      "day": "Fri",
+      "orders": [
+        145,
+        16,
+        164,
+        98,
+        112,
+        226,
+        64,
+        129,
+        157,
+        19,
+        83,
+        172,
+        144
+      ],
+      "miles": 415.0,
+      "cube": 2825,
+      "overnight": true
+    },
+    {
+      "vehicle": "van",
+      "day": "Fri",
+      "orders": [
+        114,
+        161,
+        94,
+        30,
+        41,
+        213,
+        111,
+        204,
+        17,
+        143,
+        44
+      ],
+      "miles": 340.0,
+      "cube": 2267,
+      "overnight": true
+    },
+    {
+      "vehicle": "van",
+      "day": "Fri",
+      "orders": [
+        2,
+        203,
+        89,
+        130,
+        198,
+        228,
+        249,
+        59,
+        126
+      ],
+      "miles": 183.0,
+      "cube": 2435,
+      "overnight": false
+    }
+  ]
+}

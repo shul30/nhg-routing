@@ -13,10 +13,25 @@ from nhg.checker import unload_hours, SPEED, DRIVE_MAX, DUTY_MAX, OPEN, CLOSE
 EPS = 1e-9
 
 
-def evaluate_route(route, orders, dist, depot="01887", capacity=3200, rate=0.03):
-    """route: list of order IDs (no depot zeros). Returns (feasible, miles, info)."""
+# M2 mixed fleet: vehicle parameters (capacity ft3, unload min per ft3)
+VAN = (3200, 0.03)
+STRAIGHT_TRUCK = (1400, 0.043)
+FLEET = {"van": VAN, "st": STRAIGHT_TRUCK}
+
+
+def vehicle_for(route, orders):
+    """A route must use a straight truck if any of its stores has a restricted dock."""
+    return "st" if any(orders[o].st_required for o in route) else "van"
+
+
+def evaluate_route(route, orders, dist, depot="01887", capacity=3200, rate=0.03, fleet=None):
+    """route: list of order IDs (no depot zeros). Returns (feasible, miles, info).
+    If fleet is given (e.g. FLEET), the vehicle type is chosen from the route's stores
+    and its capacity / unload rate override `capacity` and `rate` (M2 mixed fleet)."""
     if not route:
         return True, 0.0, {}
+    if fleet is not None:
+        capacity, rate = fleet[vehicle_for(route, orders)]
     if sum(orders[o].cube for o in route) > capacity:
         return False, None, {"reason": "capacity"}
     day = orders[route[0]].day

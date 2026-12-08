@@ -1,0 +1,54 @@
+{
+  "CW + Local Search": {
+    "start_miles": 6835.0,
+    "best": 6748.0,
+    "best_seed": 0,
+    "mean": 6814.6,
+    "sd": 31.7,
+    "worst": 6834.0,
+    "mean_runtime_s": 1.39,
+    "all_runs": [
+      6748,
+      6827,
+      6827,
+      6834,
+      6832,
+      6755,
+      6831,
+      6832,
+      6829,
+      6831
+    ]
+  },
+  "Nearest Neighbor": {
+    "start_miles": 8561.0,
+    "best": 6992.0,
+    "best_seed": 5,
+    "mean": 7195.9,
+    "sd": 120.8,
+    "worst": 7407.0,
+    "mean_runtime_s": 1.39,
+    "all_runs": [
+      7407,
+      7365,
+      7277,
+      7128,
+      7185,
+      6992,
+      7092,
+      7107,
+      7226,
+      7180
+    ]
+  },
+  "best_plan": {
+    "start": "CW + Local Search",
+    "seed": 0,
+    "total_miles": 6748.0,
+    "routes": 28,
+    "feasible": true,
+    "overnight_returns": 9,
+    "max_drive_h": 9.75,
+    "max_duty_h": 13.25
+  }
+}

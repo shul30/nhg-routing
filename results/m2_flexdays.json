@@ -1,0 +1,564 @@
+{
+  "assumptions": {
+    "bundle": "store-day",
+    "shift": "+/-1 day",
+    "keep_visit_frequency": true,
+    "workload_band": 0.15
+  },
+  "net_moves": [
+    {
+      "store": "01060",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 151,
+      "orders": 1
+    },
+    {
+      "store": "01101",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 140,
+      "orders": 1
+    },
+    {
+      "store": "01420",
+      "from_day": "Fri",
+      "to_day": "Thu",
+      "cube": 444,
+      "orders": 1
+    },
+    {
+      "store": "01730",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 226,
+      "orders": 1
+    },
+    {
+      "store": "01752",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 180,
+      "orders": 1
+    },
+    {
+      "store": "01801",
+      "from_day": "Fri",
+      "to_day": "Thu",
+      "cube": 195,
+      "orders": 1
+    },
+    {
+      "store": "01801",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 461,
+      "orders": 2
+    },
+    {
+      "store": "01845",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 397,
+      "orders": 2
+    },
+    {
+      "store": "01854",
+      "from_day": "Wed",
+      "to_day": "Thu",
+      "cube": 159,
+      "orders": 1
+    },
+    {
+      "store": "01886",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 163,
+      "orders": 1
+    },
+    {
+      "store": "02110",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 272,
+      "orders": 2
+    },
+    {
+      "store": "02111",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 120,
+      "orders": 1
+    },
+    {
+      "store": "02114",
+      "from_day": "Fri",
+      "to_day": "Thu",
+      "cube": 140,
+      "orders": 1
+    },
+    {
+      "store": "02115",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 135,
+      "orders": 1
+    },
+    {
+      "store": "02115",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 420,
+      "orders": 2
+    },
+    {
+      "store": "02116",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 665,
+      "orders": 3
+    },
+    {
+      "store": "02138",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 284,
+      "orders": 2
+    },
+    {
+      "store": "02139",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 604,
+      "orders": 2
+    },
+    {
+      "store": "02142",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 424,
+      "orders": 3
+    },
+    {
+      "store": "02188",
+      "from_day": "Thu",
+      "to_day": "Wed",
+      "cube": 146,
+      "orders": 1
+    },
+    {
+      "store": "02210",
+      "from_day": "Mon",
+      "to_day": "Tue",
+      "cube": 163,
+      "orders": 1
+    },
+    {
+      "store": "02467",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 143,
+      "orders": 1
+    },
+    {
+      "store": "02493",
+      "from_day": "Thu",
+      "to_day": "Wed",
+      "cube": 582,
+      "orders": 3
+    },
+    {
+      "store": "02766",
+      "from_day": "Thu",
+      "to_day": "Wed",
+      "cube": 345,
+      "orders": 1
+    },
+    {
+      "store": "03431",
+      "from_day": "Wed",
+      "to_day": "Thu",
+      "cube": 246,
+      "orders": 2
+    },
+    {
+      "store": "03755",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 189,
+      "orders": 1
+    },
+    {
+      "store": "03906",
+      "from_day": "Mon",
+      "to_day": "Tue",
+      "cube": 244,
+      "orders": 1
+    },
+    {
+      "store": "06032",
+      "from_day": "Wed",
+      "to_day": "Thu",
+      "cube": 280,
+      "orders": 2
+    },
+    {
+      "store": "06033",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 168,
+      "orders": 1
+    },
+    {
+      "store": "06043",
+      "from_day": "Mon",
+      "to_day": "Tue",
+      "cube": 159,
+      "orders": 1
+    },
+    {
+      "store": "06050",
+      "from_day": "Fri",
+      "to_day": "Thu",
+      "cube": 186,
+      "orders": 1
+    },
+    {
+      "store": "06062",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 286,
+      "orders": 1
+    },
+    {
+      "store": "06082",
+      "from_day": "Tue",
+      "to_day": "Wed",
+      "cube": 256,
+      "orders": 2
+    },
+    {
+      "store": "06103",
+      "from_day": "Thu",
+      "to_day": "Wed",
+      "cube": 102,
+      "orders": 1
+    },
+    {
+      "store": "06106",
+      "from_day": "Tue",
+      "to_day": "Mon",
+      "cube": 164,
+      "orders": 1
+    },
+    {
+      "store": "06108",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 246,
+      "orders": 1
+    },
+    {
+      "store": "06269",
+      "from_day": "Wed",
+      "to_day": "Tue",
+      "cube": 304,
+      "orders": 2
+    },
+    {
+      "store": "06415",
+      "from_day": "Mon",
+      "to_day": "Tue",
+      "cube": 213,
+      "orders": 1
+    },
+    {
+      "store": "06492",
+      "from_day": "Thu",
+      "to_day": "Fri",
+      "cube": 103,
+      "orders": 1
+    }
+  ],
+  "search_steps": 49,
+  "table": [
+    {
+      "plan": "Fixed days (M2 mixed fleet)",
+      "miles": 7396,
+      "sa_mean": 7460,
+      "sa_sd": 31,
+      "van_routes": 21,
+      "st_routes": 15,
+      "vans": 5,
+      "straight_trucks": 5,
+      "max_day_cube": 15192,
+      "min_day_cube": 10223,
+      "feasible": true
+    },
+    {
+      "plan": "Flexible days (M2 mixed fleet)",
+      "miles": 6864,
+      "sa_mean": 6875,
+      "sa_sd": 6,
+      "van_routes": 20,
+      "st_routes": 14,
+      "vans": 6,
+      "straight_trucks": 4,
+      "max_day_cube": 14417,
+      "min_day_cube": 11647,
+      "feasible": true
+    }
+  ],
+  "search_log": [
+    {
+      "step": 0,
+      "miles": 7742.0,
+      "violation": 1043.260000000002
+    },
+    {
+      "step": 1,
+      "miles": 7643.0,
+      "violation": 899.9300000000003
+    },
+    {
+      "step": 2,
+      "miles": 7620.0,
+      "violation": 899.9300000000003
+    },
+    {
+      "step": 3,
+      "miles": 7609.0,
+      "violation": 673.9300000000003
+    },
+    {
+      "step": 4,
+      "miles": 7596.0,
+      "violation": 673.9300000000003
+    },
+    {
+      "step": 5,
+      "miles": 7595.0,
+      "violation": 673.9300000000003
+    },
+    {
+      "step": 6,
+      "miles": 7585.0,
+      "violation": 276.9300000000003
+    },
+    {
+      "step": 7,
+      "miles": 7580.0,
+      "violation": 276.9300000000003
+    },
+    {
+      "step": 8,
+      "miles": 7579.0,
+      "violation": 276.9300000000003
+    },
+    {
+      "step": 9,
+      "miles": 7586.0,
+      "violation": 194.86000000000058
+    },
+    {
+      "step": 10,
+      "miles": 7565.0,
+      "violation": 194.86000000000058
+    },
+    {
+      "step": 11,
+      "miles": 7567.0,
+      "violation": 176.9300000000003
+    },
+    {
+      "step": 12,
+      "miles": 7566.0,
+      "violation": 176.9300000000003
+    },
+    {
+      "step": 13,
+      "miles": 7577.0,
+      "violation": 74.86000000000058
+    },
+    {
+      "step": 14,
+      "miles": 7589.0,
+      "violation": 41.93000000000029
+    },
+    {
+      "step": 15,
+      "miles": 7586.0,
+      "violation": 41.93000000000029
+    },
+    {
+      "step": 16,
+      "miles": 7565.0,
+      "violation": 0
+    },
+    {
+      "step": 17,
+      "miles": 7564.0,
+      "violation": 0
+    },
+    {
+      "step": 18,
+      "miles": 7562.0,
+      "violation": 0
+    },
+    {
+      "step": 19,
+      "miles": 7554.0,
+      "violation": 0
+    },
+    {
+      "step": 20,
+      "miles": 7527.0,
+      "violation": 0
+    },
+    {
+      "step": 21,
+      "miles": 7412.0,
+      "violation": 0
+    },
+    {
+      "step": 22,
+      "miles": 7360.0,
+      "violation": 0
+    },
+    {
+      "step": 23,
+      "miles": 7342.0,
+      "violation": 0
+    },
+    {
+      "step": 24,
+      "miles": 7210.0,
+      "violation": 0
+    },
+    {
+      "step": 25,
+      "miles": 7187.0,
+      "violation": 0
+    },
+    {
+      "step": 26,
+      "miles": 7165.0,
+      "violation": 0
+    },
+    {
+      "step": 27,
+      "miles": 7154.0,
+      "violation": 0
+    },
+    {
+      "step": 28,
+      "miles": 7122.0,
+      "violation": 0
+    },
+    {
+      "step": 29,
+      "miles": 7093.0,
+      "violation": 0
+    },
+    {
+      "step": 30,
+      "miles": 7089.0,
+      "violation": 0
+    },
+    {
+      "step": 31,
+      "miles": 7079.0,
+      "violation": 0
+    },
+    {
+      "step": 32,
+      "miles": 7064.0,
+      "violation": 0
+    },
+    {
+      "step": 33,
+      "miles": 7041.0,
+      "violation": 0
+    },
+    {
+      "step": 34,
+      "miles": 7039.0,
+      "violation": 0
+    },
+    {
+      "step": 35,
+      "miles": 7038.0,
+      "violation": 0
+    },
+    {
+      "step": 36,
+      "miles": 7021.0,
+      "violation": 0
+    },
+    {
+      "step": 37,
+      "miles": 7018.0,
+      "violation": 0
+    },
+    {
+      "step": 38,
+      "miles": 7016.0,
+      "violation": 0
+    },
+    {
+      "step": 39,
+      "miles": 7011.0,
+      "violation": 0
+    },
+    {
+      "step": 40,
+      "miles": 6996.0,
+      "violation": 0
+    },
+    {
+      "step": 41,
+      "miles": 6992.0,
+      "violation": 0
+    },
+    {
+      "step": 42,
+      "miles": 6981.0,
+      "violation": 0
+    },
+    {
+      "step": 43,
+      "miles": 6966.0,
+      "violation": 0
+    },
+    {
+      "step": 44,
+      "miles": 6956.0,
+      "violation": 0
+    },
+    {
+      "step": 45,
+      "miles": 6955.0,
+      "violation": 0
+    },
+    {
+      "step": 46,
+      "miles": 6954.0,
+      "violation": 0
+    },
+    {
+      "step": 47,
+      "miles": 6947.0,
+      "violation": 0
+    },
+    {
+      "step": 48,
+      "miles": 6939.0,
+      "violation": 0
+    },
+    {
+      "step": 49,
+      "miles": 6927.0,
+      "violation": 0
+    }
+  ]
+}
